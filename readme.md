@@ -6,7 +6,7 @@ Este é um projeto de Visão Computacional que utiliza processamento digital de 
 
 ## 🛠️ Tecnologias e Ferramentas
 
-* **Python 3.x**
+* **Python 3.11.9**
 * **OpenCV (`cv2`)**: Para captura de vídeo, manipulação de frames, subtração de fundo e desenho de overlays.
 * **NumPy**: Para manipulação eficiente das matrizes de imagem (máscaras e regiões de interesse).
 * **Ambiente Virtual (`venv`)**: Para isolamento e gerenciamento de dependências.
